@@ -1,0 +1,34 @@
+# Environment for the figure code (the packages the code uses, with the versions used for the paper results).
+#   conda env create -f environment.yml          # creates "codec_aot"; use -n <name> for another name
+#   conda activate codec_aot
+# ffmpeg/ffprobe come from conda-forge (GPL build with libx264 / libx265 / libvpx). The encoder versions are pinned
+# because encoded files depend on them. common/config.py reads ffmpeg/ffprobe from ENV (placeholder
+# "/path/to/python/env/bin"): set ENV to this environment's bin folder, or after activating run
+#   export CVPR_FF_BIN=$CONDA_PREFIX/bin
+# Also set SSV2 in common/config.py to your Something-Something-v2 folder.
+# PyTorch is the CUDA 12.6 wheel.
+name: codec_aot
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.13
+  - ffmpeg=8.0.1=gpl_h43fde53_912    # exact builds used for the paper results
+  - x264=1!164.3095=h166bdaf_2
+  - x265=3.5=h924138e_3
+  - libvpx=1.15.2=hd2095e1_1
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.13.0+cu126
+      - torchvision==0.28.0+cu126
+      - transformers==5.15.1         # DINOv3, V-JEPA 2, MAE, CLIP, SigLIP, ConvNeXt, VideoPrism, Qwen3-VL vision config
+      - huggingface_hub==1.28.0
+      - safetensors==0.8.0
+      - numpy==2.5.2
+      - pandas==3.0.5
+      - pyarrow==25.0.1              # pandas string dtype
+      - scipy==1.18.1
+      - opencv-python==5.0.0.93
+      - av==18.1.0                   # PyAV, decoding
+      - pillow==12.3.0
+      - matplotlib==3.11.1
