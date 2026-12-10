@@ -13,6 +13,8 @@
 <br>
 
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)]()
+[![AoT-CF](https://img.shields.io/badge/HuggingFace-AoTCF-ffd21e.svg)](https://huggingface.co/datasets/Jessica-bader/AoT-CF)
+[![AoT-CF](https://img.shields.io/badge/HuggingFace-COCOCHAOS-ffd21e.svg)](https://huggingface.co/datasets/Jessica-bader/COCOCHAOS)
 </div>
 
 <h3 align="center">Abstract</h3>
@@ -27,7 +29,7 @@
 
 
 ## Code
-This repository contains code for replicating the experiments in the paper "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead". Datasets will be available soon.
+This repository contains code for replicating the experiments in the paper "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead".
 
 
 
