@@ -12,7 +12,7 @@
 <br>
 <br>
 
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)]()
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](https://arxiv.org/abs/2612.17284)
 [![AoT-CF](https://img.shields.io/badge/HuggingFace-AoTCF-ffd21e.svg)](https://huggingface.co/datasets/Jessica-bader/AoT-CF)
 [![AoT-CF](https://img.shields.io/badge/HuggingFace-COCOCHAOS-ffd21e.svg)](https://huggingface.co/datasets/Jessica-bader/COCOCHAOS)
 </div>
